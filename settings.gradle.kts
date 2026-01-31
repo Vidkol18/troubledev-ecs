@@ -1,8 +1,8 @@
-rootProject.name = "dev.hytalemodding"
+rootProject.name = "net.vidkol"
 
 plugins {
     // See documentation on https://scaffoldit.dev
-    id("dev.scaffoldit") version "0.2.1"
+    id("dev.scaffoldit") version "0.2.2"
 }
 
 //
@@ -10,8 +10,11 @@ plugins {
 //
 hytale {
     manifest {
-        Group = "HytaleModding"
-        Name = "ExamplePlugin"
-        Main = "dev.hytalemodding.ExamplePlugin"
+        Group = "Vidkol"
+        Name = "MiniRPGPlugin"
+        Main = "net.vidkol.RpgSystemsTutorial"
+        Version = "0.1.0"
+        Description = "An ECS plugin following TroubleDEV's tutorial."
+        Dependencies = mapOf("Hytale:DamageModule" to "*")
     }
 }

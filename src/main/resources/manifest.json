@@ -1,8 +1,8 @@
 {
-    "Group": "HytaleModding",
-    "Name": "ExamplePlugin",
-    "Version": "0.0.0",
-    "Description": "Description of your plugin",
+    "Group": "Vidkol",
+    "Name": "MiniRPGPlugin",
+    "Version": "0.1.0",
+    "Description": "An ECS plugin following TroubleDEV's tutorial.",
     "Authors": [
         {
             "Name": "Your Name",
@@ -13,8 +13,10 @@
     "Website": "https://your-plugin-website.com",
     "DisabledByDefault": false,
     "IncludesAssetPack": false,
-    "Dependencies": {},
+    "Dependencies": {
+        "Hytale:DamageModule": "*"
+    },
     "OptionalDependencies": {},
     "ServerVersion": "*",
-    "Main": "dev.hytalemodding.ExamplePlugin"
+    "Main": "net.vidkol.RpgSystemsTutorial"
 }
